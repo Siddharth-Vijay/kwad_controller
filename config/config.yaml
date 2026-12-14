@@ -1,0 +1,73 @@
+control:
+  dt: 0.02
+  status_update_rate: 1.0
+flight:
+  safety:
+    max_angle_ref: 20.0
+    max_pitch_angle: 45.0
+    max_roll_angle: 45.0
+  takeoff_duration: 8.0
+  target_altitude: -10.0
+  target_position:
+    x: 5.0
+    y: 5.0
+joystick:
+  altitude_sensitivity: 1.0
+  pitch_sensitivity: 0.1
+  roll_sensitivity: 0.1
+  yaw_sensitivity: 0.1
+motors:
+  k_thrust: 8.54858e-06
+  k_torque: 0.016
+  max_motor_speed: 838
+pid_controllers:
+  altitude:
+    integrator_limit: 5.0
+    kd: 4.999794790114489
+    ki: 0.5002185451944192
+    kp: 9.999670208572471
+  pitch:
+    angle:
+      integrator_limit: 0.5
+      kd: 0.5
+      ki: 0.1
+      kp: 3.0
+    rate:
+      kp: 0.02
+  position_x:
+    integrator_limit: 0.5
+    kd: 2.0
+    ki: 0.0
+    kp: 1.0
+  position_y:
+    integrator_limit: 0.5
+    kd: 2.0
+    ki: 0.0
+    kp: 1.0
+  roll:
+    angle:
+      integrator_limit: 0.5
+      kd: 0.5
+      ki: 0.1
+      kp: 3.0
+    rate:
+      kp: 0.02
+  yaw:
+    angle:
+      integrator_limit: 0.5
+      kd: 0.5
+      ki: 0.1
+      kp: 5.0
+    rate:
+      kp: 0.02
+quadcopter:
+  arm_length: 0.25
+  gravity: 9.81
+  inertia:
+    Ixx: 0.029
+    Iyy: 0.029
+    Izz: 0.055
+  mass: 1.5
+  settling_time_tolerance: 0.02
+  step_amplitude: 1.0
+  step_duration: 10.0
